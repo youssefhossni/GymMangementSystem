@@ -4,6 +4,7 @@ namespace GymMangementSystem
     {
         public static void Main(string[] args)
         {
+            //Hello
             var builder = WebApplication.CreateBuilder(args);
 
             // Add services to the container.
