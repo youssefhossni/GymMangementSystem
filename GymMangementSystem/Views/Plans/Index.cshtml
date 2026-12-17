@@ -1,14 +1,29 @@
-﻿@using GymMangementSystem.Entities
-
-@model IEnumerable<Plan>
+﻿
+@model IEnumerable<PlanViewModel>
 @{
     ViewData["Title"] = "Plans";
-    Layout = "_Layout";
+   
 
 }
 
+@if (TempData["SucessMessage"] is not null || TempData["ErorrMessage"] is not null)
+{
+    <div class="toasts" role="status" aria-live="polite">
+
+        
+        @if (TempData["SucessMessage"] is not null)
+        {
+            <div class="toast-r"><i class="bi bi-check-circle-fill"></i><span>@TempData["SucessMessage"]</span><button type="button" aria-label="Close">&times;</button></div>
+
+        }
+        @if (TempData["ErorrMessage"] is not null)
+        {
+            <div class="toast-r error"><i class="bi bi-exclamation-circle-fill"></i><span>@TempData["ErorrMessage"]</span><button type="button" aria-label="Close">&times;</button></div>
+        }
+    </div>
 
 
+}
 
 
 
