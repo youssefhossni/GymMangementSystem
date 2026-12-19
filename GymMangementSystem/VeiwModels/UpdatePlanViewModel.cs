@@ -2,7 +2,7 @@
 
 namespace GymMangementSystem.VeiwModels
 {
-    public class EditPlanViewModel
+    public class UpdatePlanViewModel
     {
         [Display(Name ="Name")]
         public string PlanName { get; set; }
