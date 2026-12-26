@@ -22,6 +22,13 @@ namespace GymMangementSystem
             builder.Services.AddScoped<IMembershipRepository, MembershipRepository>();
             builder.Services.AddScoped<IPlanService,PlanService>();
             builder.Services.AddScoped<IMemberService,MemberService>();
+            builder.Services.AddAutoMapper(options =>
+
+            {
+                options.AddProfile(new MappingProfile());
+            
+            
+            });
             builder.Services.AddScoped<IMemberRepository, MemberRepository>();
             builder.Services.AddDbContext<GymDbContext>(options =>
             {
